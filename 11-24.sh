@@ -15,7 +15,7 @@ TG_CHAT_ID="${TG_CHAT_ID:-6303873752}"
 TROJAN_PASSWORD="${TROJAN_PASSWORD:-BinldLDAkkfda55588AAA}"
 
 TROJAN_PORT="${TROJAN_PORT:-51566}"
-SNI_DOMAIN="${SNI_DOMAIN:-reader.novel.qq.com}"
+SNI_DOMAIN="${SNI_DOMAIN:-aws.amazon.com}"
 DOH_URL="${DOH_URL:-https://223.5.5.5/dns-query}"
 
 # 锁版本，不用 latest
